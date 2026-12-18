@@ -1,0 +1,6 @@
+{
+  "name": "FAMILY SPACE",
+  "description": "Global family management and connection platform — One Family. One Space. One Connected World. Founded by Nayituriki Emmanuel.",
+  "requestFramePermissions": ["microphone", "camera"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
